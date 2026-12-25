@@ -1,0 +1,6 @@
+{
+  "name": "travelon-agent",
+  "displayName": "Travelon для турагента",
+  "description": "Підбір турів, мої заявки, перевірка даних туристів і статус рейсу Кишинів / Ясси",
+  "author": { "name": "Travelon", "url": "https://travelon.to" }
+}

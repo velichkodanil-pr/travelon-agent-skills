@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "travelon": { "type": "http", "url": "https://travelon.to/book/mcp" }
+  }
+}

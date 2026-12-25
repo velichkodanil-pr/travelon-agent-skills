@@ -1,0 +1,12 @@
+{
+  "name": "travelon",
+  "owner": { "name": "Travelon", "url": "https://travelon.to" },
+  "metadata": { "description": "Скіли Claude для турагентів Travelon" },
+  "plugins": [
+    {
+      "name": "travelon-agent",
+      "source": "./plugins/travelon-agent",
+      "description": "Підбір турів, мої заявки, перевірка даних туристів і статус рейсу Кишинів / Ясси"
+    }
+  ]
+}
